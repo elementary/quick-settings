@@ -8,132 +8,135 @@ msgstr ""
 "Project-Id-Version: io.elementary.quick-settings\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-02 00:42+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-28 21:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/wingpanel/"
+"quick-settings/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: src/PopoverWidget.vala:28
 msgid "Screen Reader"
-msgstr ""
+msgstr "Էկրանի ընթերցիչ"
 
 #: src/PopoverWidget.vala:35
 msgid "Onscreen Keyboard"
-msgstr ""
+msgstr "Էկրանային ստեղնաշար"
 
 #: src/PopoverWidget.vala:164
 msgid "Not logged in"
-msgstr ""
+msgstr "Մուտք գործած չէ"
 
 #: src/Services/UserManager.vala:122
 #, c-format
 msgid "Logged in as “%s”"
-msgstr ""
+msgstr "Մուտք եք գործել որպես «%s»"
 
 #: src/Services/UserManager.vala:145
 #, c-format
 msgid "%i other person logged in"
 msgid_plural "%i other people logged in"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Մուտք է գործել ևս %i մարդ"
+msgstr[1] "Մուտք է գործել ևս %i մարդ"
 
 #: src/Widgets/DarkModeToggle.vala:9
 msgid "Dark Mode"
-msgstr ""
+msgstr "Մուգ ռեժիմ"
 
 #: src/Widgets/EndSessionDialog.vala:36
 msgid "Are you sure you want to Log Out?"
-msgstr ""
+msgstr "Իսկապե՞ս ուզում եք դուրս գալ։"
 
 #: src/Widgets/EndSessionDialog.vala:37
 msgid "This will close all open applications."
-msgstr ""
+msgstr "Սա կփակի բոլոր բաց հավելվածները։"
 
 #: src/Widgets/EndSessionDialog.vala:38
 msgid "Log Out"
-msgstr ""
+msgstr "Դուրս գալ"
 
 #: src/Widgets/EndSessionDialog.vala:43
 msgid "Are you sure you want to Shut Down?"
-msgstr ""
+msgstr "Իսկապե՞ս ուզում եք անջատել։"
 
 #: src/Widgets/EndSessionDialog.vala:44
 msgid "This will close all open applications and turn off this device."
-msgstr ""
+msgstr "Սա կփակի բոլոր բաց հավելվածներն ու կանջատի այս սարքը։"
 
 #: src/Widgets/EndSessionDialog.vala:45
 msgid "Shut Down"
-msgstr ""
+msgstr "Անջատել"
 
 #: src/Widgets/EndSessionDialog.vala:58
 msgid "Restart"
-msgstr ""
+msgstr "Վերագործարկել"
 
 #: src/Widgets/EndSessionDialog.vala:66
 msgid "Cancel"
-msgstr ""
+msgstr "Չեղարկել"
 
 #: src/Widgets/EndSessionDialog.vala:82
 msgid "Install pending system updates"
-msgstr ""
+msgstr "Տեղադրել սպասվող համակարգային թարմացումները"
 
 #: src/Widgets/PreventSleepToggle.vala:12
 msgid "Prevent Sleep"
-msgstr ""
+msgstr "Կանխել քնի ռեժիմը"
 
 #: src/Widgets/RotationToggle.vala:9
 msgid "Rotation Lock"
-msgstr ""
+msgstr "Պտտման կողպում"
 
 #: src/Widgets/SessionBox.vala:17
 msgid "System Settings…"
-msgstr ""
+msgstr "Համակարգի կարգավորումներ…"
 
 #: src/Widgets/SessionBox.vala:22
 msgid "Suspend"
-msgstr ""
+msgstr "Կասեցնել"
 
 #: src/Widgets/SessionBox.vala:27 src/Widgets/SessionBox.vala:83
 #: src/Widgets/SessionBox.vala:88
 msgid "Lock"
-msgstr ""
+msgstr "Կողպել"
 
 #: src/Widgets/SessionBox.vala:32
 msgid "Shut Down…"
-msgstr ""
+msgstr "Անջատել…"
 
 #: src/Widgets/TextScale.vala:17
 msgid "Decrease text size"
-msgstr ""
+msgstr "Փոքրացնել տեքստի չափը"
 
 #: src/Widgets/TextScale.vala:32
 msgid "Increase text size"
-msgstr ""
+msgstr "Մեծացնել տեքստի չափը"
 
 #: src/Widgets/UserList.vala:43
 msgid "User Accounts Settings…"
-msgstr ""
+msgstr "Օգտատերերի հաշիվների կարգավորումներ…"
 
 #: src/Widgets/UserRow.vala:83 src/Widgets/UserRow.vala:95
 #: src/Widgets/UserRow.vala:100
 msgid "Log Out…"
-msgstr ""
+msgstr "Դուրս գալ…"
 
 #: src/Widgets/UserRow.vala:135
 msgid "Logged in"
-msgstr ""
+msgstr "Մուտք գործած"
 
 #: src/Widgets/UserRow.vala:137
 msgid "Logged out"
-msgstr ""
+msgstr "Դուրս եկած"
 
 #: src/Widgets/UserRow.vala:147
 msgid "Locked"
-msgstr ""
+msgstr "Կողպված"
 
 #: src/Widgets/UserRow.vala:150
 msgid "Guest"
-msgstr ""
+msgstr "Հյուր"
