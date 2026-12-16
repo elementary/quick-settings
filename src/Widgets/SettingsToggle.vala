@@ -25,6 +25,10 @@ public class QuickSettings.SettingsToggle : Gtk.FlowBoxChild {
         );
     }
 
+    class construct {
+        set_css_name ("settings-toggle");
+    }
+
     construct {
         button = new Gtk.ToggleButton () {
             halign = CENTER
