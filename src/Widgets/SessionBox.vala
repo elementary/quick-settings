@@ -12,6 +12,11 @@ public class QuickSettings.SessionBox : Gtk.Box {
         Object (server_type: server_type);
     }
 
+
+    class construct {
+        set_css_name ("settings-toggle");
+    }
+
     construct {
         var settings_button = new Gtk.Button.from_icon_name ("preferences-system-symbolic") {
             tooltip_text = _("System Settings…")

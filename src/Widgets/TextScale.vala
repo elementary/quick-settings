@@ -9,7 +9,7 @@ public class QuickSettings.TextScale : Gtk.Box {
     private Settings interface_settings;
 
     class construct {
-        set_css_name ("scalebox");
+        set_css_name ("settings-toggle");
     }
 
     construct {
