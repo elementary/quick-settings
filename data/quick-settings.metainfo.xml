@@ -31,6 +31,18 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="9.0.0" date="2026-12-28" urgency="medium">
+      <description>
+        <p>Other Improvements:</p>
+        <ul>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/quick-settings/issues/154">EndSessionDialog never appears once it's cancelled</issue>
+      </issues>
+    </release>
+
     <release version="1.4.0" date="2026-01-27" urgency="medium">
       <description>
         <p>Other Improvements:</p>
