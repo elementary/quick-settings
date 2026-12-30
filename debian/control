@@ -25,4 +25,4 @@ Depends:
     ${shlibs:Depends}
 Enhances: io.elementary.wingpanel
 Description: WingPanel Quick Settings Indicator
- WingPanel Quick Settings Indicator
+ Access frequently used settings and system actions
